@@ -8,12 +8,13 @@
 body {
     display: grid;
     grid-template-columns: minmax(250px, 300px) 1fr minmax(150px, 200px);
-    grid-template-rows: 300px 90vh 150px;
+    grid-template-rows: 200px 90vh 150px;
     grid-template-areas: 
         "header header header"
         "aside-left main aside-right"
         "footer footer footer";
     gap: 1rem;
+    padding: 1rem;
 }
 
 .header {
