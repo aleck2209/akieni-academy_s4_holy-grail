@@ -1,0 +1,53 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: grid;
+    grid-template-columns: minmax(250px, 300px) 1fr minmax(150px, 200px);
+    grid-template-rows: 300px 90vh 150px;
+    grid-template-areas: 
+        "header header header"
+        "aside-left main aside-right"
+        "footer footer footer";
+    gap: 1rem;
+}
+
+.header {
+    grid-area: header;
+    background-color: #eeeeee;
+    padding: 1rem;
+}
+
+.aside-left {
+    grid-area: aside-left;
+    background-color: #eeeeee;
+    padding: 1rem;
+}
+
+.main {
+    grid-area: main;
+    background-color: #eeeeee;
+    padding: 1rem;
+}
+
+.aside-right {
+    grid-area: aside-right;
+    background-color: #eeeeee;
+    padding: 1rem;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: #eeeeee;
+    padding: 1rem;
+}
+
+p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+}
